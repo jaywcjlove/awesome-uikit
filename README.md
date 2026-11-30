@@ -676,6 +676,7 @@ Components for React Native applications
 - [shadcn-vite-starter](https://github.com/7ovr/shadcn-vite-starter) <img align="bottom" height="13" src="https://badgen.net/github/stars/7ovr/shadcn-vite-starter?label=" /> - Vite and React app shell starter on shadcn/ui and Base UI, set up so coding agents follow its patterns. [![Open-Source Software][OSS Icon]](https://github.com/7ovr/shadcn-vite-starter)
 - [AdminKit for React](https://adminkit.io/react/) <img align="bottom" height="13" src="https://badgen.net/github/stars/adminkit/adminkit-react?label=" /> - Free Bootstrap 5 admin template for React 19, TypeScript and Vite, with light and dark mode. [![Open-Source Software][OSS Icon]](https://github.com/adminkit/adminkit-react)
 - [AdminKit for Next.js](https://adminkit.io/nextjs/) <img align="bottom" height="13" src="https://badgen.net/github/stars/adminkit/adminkit-nextjs?label=" /> - Free Bootstrap 5 admin template for the Next.js 16 App Router, React 19 and TypeScript, with light and dark mode. [![Open-Source Software][OSS Icon]](https://github.com/adminkit/adminkit-nextjs)
+- [UKD Store React Dashboard Templates](https://store.usmankhairdin.com/dashboards/) - Paid React and Vite dashboard templates with ready industry demos (hotel, clinic, logistics, DevOps, IoT and more), each with a live demo.
 
 ### Vue
 
