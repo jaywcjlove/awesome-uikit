@@ -768,6 +768,7 @@ Components for React Native applications
 
 - [Bootstrap CheatSheet](https://bootstrap-cheatsheet.themeselection.com/) <img align="bottom" height="13" src="https://badgen.net/github/stars/themeselection/bootstrap-cheatsheet?label=" /> - An interactive list of Bootstrap classes, variables, and mixins. The only Bootstrap CheatSheet you will ever need. [![Open-Source Software][OSS Icon]](https://github.com/themeselection/bootstrap-cheatsheet)
 - [tweakcn](https://tweakcn.com) <img align="bottom" height="13" src="https://badgen.net/github/stars/jnsahaj/tweakcn?label=" /> - Beautiful themes for shadcn/ui. Customize colors, typography, and more in real-time.[![Open-Source Software][OSS Icon]](https://github.com/jnsahaj/tweakcn)
+- [Everyone's Design](https://everyonesdesign.pages.dev/) <img align="bottom" height="13" src="https://badgen.net/github/stars/flffkaos-pixel/everyone-s-design?label=" /> - Reference sheet for 76 brand design systems, with their color, type and radius tokens as CSS variables and JSON, plus a shadcn/ui registry.[![Open-Source Software][OSS Icon]](https://github.com/flffkaos-pixel/everyone-s-design)
 
 [hot Icon]: https://jaywcjlove.github.io/sb/ico/min-hot.svg "Hot"
 [OSS Icon]: https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open source ui componet on Github"
