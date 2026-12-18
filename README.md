@@ -247,6 +247,7 @@ Most of this comes from: [The Ultimate Guide to JavaScript Frameworks](https://j
 - [Pywebview](https://github.com/r0x0r/pywebview) <img align="bottom" height="13" src="https://badgen.net/github/stars/r0x0r/pywebview?label=" /> - Lightweight Python wrapper for building desktop GUIs with web technologies. [![Open-Source Software][OSS Icon]](https://github.com/r0x0r/pywebview)
 - [React Native for macOS](https://github.com/microsoft/react-native-macos) <img align="bottom" height="13" src="https://badgen.net/github/stars/microsoft/react-native-macos?label=" /> - Build native macOS apps with React. [![Open-Source Software][OSS Icon]](https://github.com/microsoft/react-native-macos)
 - [React Native for Windows](https://github.com/microsoft/react-native-windows) <img align="bottom" height="13" src="https://badgen.net/github/stars/microsoft/react-native-windows?label=" /> - Build native Windows apps with React Native. [![Open-Source Software][OSS Icon]](https://github.com/microsoft/react-native-windows)
+- [Rune](https://github.com/anomalyco/rune) - Cross-platform native UI framework for desktop, mobile, and web apps, built with Rust. [![Open-Source Software][OSS Icon]](https://github.com/anomalyco/rune)
 - [Tauri](https://github.com/tauri-apps/tauri) <img align="bottom" height="13" src="https://badgen.net/github/stars/tauri-apps/tauri?label=" /> - Build smaller, faster, and more secure desktop and mobile applications with a web frontend. [![Open-Source Software][OSS Icon]](https://github.com/tauri-apps/tauri)
 
 ## Web Components
