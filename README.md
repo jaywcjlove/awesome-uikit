@@ -751,6 +751,7 @@ Components for React Native applications
 - [Amazing Bootstrap Admin Templates](https://adminmart.com/templates/bootstrap/) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsuite/rsuite-admin-template?label=" /> - A Collection of Bootstrap Admin Templates by AdminMart Team. [![Open-Source Software][OSS Icon]](https://github.com/adminmart)
 - [Bootstrap Templates](https://themeselection.com/item/category/bootstrap-admin-templates/) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsuite/rsuite-admin-template?label=" /> - Awesome Collection of Bootstrap Admin Templates by ThemeSelection Team. [![Open-Source Software][OSS Icon]](https://github.com/themeselection)
 - [AdminKit](https://adminkit.io/bootstrap/) <img align="bottom" height="13" src="https://badgen.net/github/stars/adminkit/adminkit?label=" /> - Free Bootstrap 5 admin template in plain HTML, Sass and JavaScript, with light and dark mode and no jQuery. [![Open-Source Software][OSS Icon]](https://github.com/adminkit/adminkit)
+- [BookTemplatesPro](https://www.booktemplatespro.com/) - LaTeX book templates and AI-assisted typesetting workflows designed for independent KDP and trade book authors
 
 
 ## Icon Libraries
