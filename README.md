@@ -289,6 +289,7 @@ Most of this comes from: [The Ultimate Guide to JavaScript Frameworks](https://j
 
 *<a href="https://github.com/facebook/react"><img src="./assets/react.svg" height="14px" /></a> [React](https://github.com/facebook/react) based component library.*
 
+- [Chilun UI](https://ui.chilunlab.com/) <img align="bottom" height="13" src="https://badgen.net/github/stars/chilunlab/chilun-ui?label=" /> - 11,997+ interactive React & Tailwind UI assets, AI engineering prompts, drop-in CLI (`npx chilun-ui`), and MCP server. [![Open-Source Software][OSS Icon]](https://github.com/chilunlab/chilun-ui)
 - [uiw](http://uiwjs.github.io/) <img align="bottom" height="13" src="https://badgen.net/github/stars/uiwjs/uiw?label=" /> - A high quality UI Toolkit, A Component Library for React. [![Open-Source Software][OSS Icon]](https://github.com/uiwjs/uiw)
 - [AgnosticUI](https://www.agnosticui.com/) <img align="bottom" height="13" src="https://badgen.net/github/stars/agnosticui/agnosticui?label=" /> - Accessible Component Primitives that work with React, Vue 3, Svelte, and Angular [![Open-Source Software][OSS Icon]](https://github.com/agnosticui/agnosticui)
 - [ANT DESIGN](https://ant.design/index-cn) <img align="bottom" height="13" src="https://badgen.net/github/stars/ant-design/ant-design?label=" /> - A UI Design Language. [![Open-Source Software][OSS Icon]](https://github.com/ant-design/ant-design)
