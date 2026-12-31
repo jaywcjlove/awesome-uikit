@@ -755,6 +755,7 @@ Components for React Native applications
 - [Amazing Bootstrap Admin Templates](https://adminmart.com/templates/bootstrap/) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsuite/rsuite-admin-template?label=" /> - A Collection of Bootstrap Admin Templates by AdminMart Team. [![Open-Source Software][OSS Icon]](https://github.com/adminmart)
 - [Bootstrap Templates](https://themeselection.com/item/category/bootstrap-admin-templates/) <img align="bottom" height="13" src="https://badgen.net/github/stars/rsuite/rsuite-admin-template?label=" /> - Awesome Collection of Bootstrap Admin Templates by ThemeSelection Team. [![Open-Source Software][OSS Icon]](https://github.com/themeselection)
 - [AdminKit](https://adminkit.io/bootstrap/) <img align="bottom" height="13" src="https://badgen.net/github/stars/adminkit/adminkit?label=" /> - Free Bootstrap 5 admin template in plain HTML, Sass and JavaScript, with light and dark mode and no jQuery. [![Open-Source Software][OSS Icon]](https://github.com/adminkit/adminkit)
+- [Panelo Lite](https://powerphp-net.github.io/panelo-lite/) <img align="bottom" height="13" src="https://badgen.net/github/stars/powerphp-net/panelo-lite?label=" /> - Free Tailwind CSS v4 admin dashboard template in plain HTML, with 12 pages, dark mode and a responsive sidebar. [![Open-Source Software][OSS Icon]](https://github.com/powerphp-net/panelo-lite)
 
 
 ## Icon Libraries
